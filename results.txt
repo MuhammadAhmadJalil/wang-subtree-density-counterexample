@@ -1,0 +1,8 @@
+Order: 17; edges: 16
+Nonempty subtrees: 275; proper: 274
+Maximum local density: 31/52; maximizers: 3
+S=[6]; extensions=169; extra total=1612; density=31/52; contains leaf=False
+S=[1, 2, 3, 4, 5, 6, 12, 13, 14]; extensions=13; extra total=62; density=31/52; contains leaf=True
+S=[6, 7, 8, 9, 10, 11, 15, 16, 17]; extensions=13; extra total=62; density=31/52; contains leaf=True
+Maximal directed cut components (root, excluded neighbor): [(5, 6), (7, 6)]
+All assertions passed.
